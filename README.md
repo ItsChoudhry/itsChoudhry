@@ -1,11 +1,12 @@
 ### itsChoudhry
 
-I'm a systems engineer in London, currently working at a big fintech company working on high performance systems and a big fan of Interpretable Context Methodology.
+I'm a systems engineer, building high performance systems & tools.
 
 **Currently diving into**
-- Virtual machines, bytecode interpreters, and runtimes
-- Concurrency, memory layouts, and perf
+- Virtual machines, interpreters, and runtimes
+- ML systems and agent workflows like Interpretable Context Methodology
 
 
-## 📫 You can reach me at  
+#### 📫 You can reach me at  
 [Email](mailto:choudhryzamjad@gmail.com) · [X (@ItsChoudhry)](https://x.com/ItsChoudhry)
+
